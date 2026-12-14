@@ -1,0 +1,26 @@
+# Files that are not part of the public website
+.git
+.github
+.gitignore
+.assetsignore
+.claude
+node_modules
+private
+scripts
+supabase
+api
+docs
+src
+wrangler.jsonc
+vercel.json
+package.json
+package-lock.json
+README.md
+SEO-GUIDE.md
+*.sql
+*.ts
+
+# Over Cloudflare 25 MiB per-file limit (need compressing or R2)
+sermons/4.mp4
+sermons/12.mp4
+sermons/13.mp4
